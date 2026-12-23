@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lục Nguyên</title>
+<meta name="claude:search" content="Game hành động đấu boss 3D góc chéo có cốt truyện, vẽ theo phong cách tranh khắc gỗ Đông Hồ. Người chơi là Chấm, một giọt mực chưa có hình, hạ sáu hộ vệ hình học để nhận sáu nguyên tố và học hình dạng của họ. Có ba chiêu, khắc hệ, hai độ khó và hai kết truyện; chơi bằng bàn phím hoặc cảm ứng. Boss rush, geometry action game.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="c" aria-label="Sân đấu"></canvas>
+<div id="nums" aria-hidden="true"></div>
+
+<div id="hud" hidden>
+  <div id="bossbar"><i id="b-ico"></i><div><p><b id="b-name"></b><span id="b-el"></span></p><div class="bar"><s id="b-lag"></s><i id="b-hp"></i><u></u></div></div></div>
+  <button id="b-pause" class="sq" aria-label="Tạm dừng"><svg viewBox="0 0 20 20"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg></button>
+  <div id="me"><div class="bar hp"><s id="p-lag"></s><i id="p-hp"></i><span id="p-num"></span></div><div class="bar rage"><i id="p-rage"></i><span>Nộ</span></div></div>
+  <div id="forms"></div>
+  <div id="joy"><i id="nub"></i></div>
+  <div id="acts">
+    <button id="b-atk"><i></i><b>Đánh</b><kbd>J</kbd></button>
+    <button id="b-skill"><i></i><b></b><kbd>K</kbd></button>
+    <button id="b-ult"><i></i><b></b><kbd>L</kbd></button>
+    <button id="b-dash"><i></i><b>Lướt</b><kbd>Space</kbd></button>
+  </div>
+</div>
+<div id="hurt"></div>
+<div id="card" hidden></div>
+<div id="cut" hidden></div>
+<div id="toast" role="status"></div>
+<div id="ui"><main class="load"><h1>Lục Nguyên</h1><p id="loadt">Đang mài mực…</p></main></div>
+<script>addEventListener('error',e=>{const t=document.getElementById('loadt');if(t)t.textContent='Không tải được game. Hãy kiểm tra mạng rồi mở lại trang.'},true)</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
